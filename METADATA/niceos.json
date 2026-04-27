@@ -1,0 +1,112 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:opencore-amr:opencore-amr:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc-c++",
+      "make"
+    ],
+    "Requires": [
+      "opencore-amr(x86-64) = 0.1.6-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/opencore-amr@0.1.6-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "0e2edd8c05b3e3d84b83ba9725f14d58b9868c28e3d5f1adc3d8016859b6772d",
+  "metadata_format": 2,
+  "package_dir": "opencore-amr",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/opencore-amr.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "opencore-amr-0.1.6.tar.gz",
+        "gost12": "e4b512f64f4db45775ee83539302431011f2b4dfd7857403f6d5f699acf0fd0f",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "opencore-amr-0.1.6.tar.gz",
+        "remote_url": "http://downloads.sourceforge.net/opencore-amr/opencore-amr-0.1.6.tar.gz",
+        "sha256": "483eb4061088e2b34b358e47540b5d495a96cd468e361050fae615b1809dc4a1",
+        "size": 939179,
+        "token": "http://downloads.sourceforge.net/opencore-amr/opencore-amr-0.1.6.tar.gz",
+        "wanted": "opencore-amr-0.1.6.tar.gz"
+      },
+      {
+        "dst_name": "opencore-amr-0.1.3-fix_pc.patch",
+        "gost12": "5dd88ef3709d60389ca92288145ede689cd98334f2da280b6174cfb89310a4db",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "opencore-amr-0.1.3-fix_pc.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/opencore-amr/raw/rawhide/f/opencore-amr-0.1.3-fix_pc.patch",
+        "sha256": "3be3daf6ae79a060329279e71d37125ef9393ba15bf4785d4908f9c3f71204d9",
+        "size": 1015,
+        "token": "https://src.fedoraproject.org/rpms/opencore-amr/raw/rawhide/f/opencore-amr-0.1.3-fix_pc.patch",
+        "wanted": "opencore-amr-0.1.3-fix_pc.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.1.6-1",
+    "gost12": "3aecbecfc6af9ca77260cc4b7495069712aeec3b3cfa588856dd80d1c03b0170",
+    "license": "Apache-2.0",
+    "name_tag": "opencore-amr",
+    "preprocessed_sha256": "8172dc8fda5633d50f07d84f723793d8714e6af031f6e8fe1af42bde251fec3e",
+    "release": "1",
+    "sha256": "10683ed54c382953d89e874bb4b6139adc38f1fd8ddb516336b4fe2b69056371",
+    "summary": "OpenCORE AMR-NB/WB speech codec library",
+    "url": "http://sourceforge.net/projects/opencore-amr/",
+    "version": "0.1.6"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "downloads.sourceforge.net",
+      "sourceforge.net",
+      "src.fedoraproject.org"
+    ]
+  }
+}

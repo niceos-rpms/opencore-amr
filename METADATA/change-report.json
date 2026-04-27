@@ -1,0 +1,64 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "opencore-amr",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.1.6-1",
+        "old": "0.1.6-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "opencore-amr",
+        "old": "opencore-amr"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.1.6",
+        "old": "0.1.6"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 2,
+      "old_total": 2,
+      "removed": [],
+      "unchanged": [
+        "opencore-amr-0.1.3-fix_pc.patch",
+        "opencore-amr-0.1.6.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "10683ed54c382953d89e874bb4b6139adc38f1fd8ddb516336b4fe2b69056371",
+      "exists_in_core": true,
+      "new_sha256": "10683ed54c382953d89e874bb4b6139adc38f1fd8ddb516336b4fe2b69056371",
+      "old_lock_sha256": "10683ed54c382953d89e874bb4b6139adc38f1fd8ddb516336b4fe2b69056371"
+    },
+    "spec_file": "opencore-amr.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "opencore-amr",
+  "run_id": "20260427T175349Z"
+}
